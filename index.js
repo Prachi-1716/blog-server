@@ -6,12 +6,12 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 const cookieParser = require('cookie-parser'); 
 const admin = require("firebase-admin");
-const serviceAccountKeyPath = path.join('/run/secrets', 'serviceAccountKey.json');
-const serviceAccountKey = require(serviceAccountKeyPath);
 const multer = require("multer");
 const {storage} = require("./cloudeConfig");
 const upload = multer({ storage });
-
+const serviceAccountKeyPath = path.join('/run/secrets', 'serviceAccountKey.json');
+const serviceAccountKey = require(serviceAccountKeyPath);
+const path = require('path');
 const authRoutes = require("./routes/authRoutes"); 
 const searchRoutes = require("./routes/searchRoutes"); 
 const blogRoutes = require("./routes/blogRoutes");
