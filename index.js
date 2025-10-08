@@ -64,10 +64,10 @@ app.get("/", (req, res, next)=>{
     res.send("Server is working");
 }); 
 
-app.use("/auth",  authRoutes);   
-app.use("/blogs", blogRoutes);
-app.use("/search", searchRoutes); 
-app.use("/users", userRoutes);
+app.use("/api/auth",  authRoutes);   
+app.use("/api/blogs", blogRoutes);
+app.use("/api/search", searchRoutes); 
+app.use("/api/users", userRoutes);
 
 // app.post("/bannerImg", isLoggedIn, upload.single("banner"), wrapAsync((req, res)=>{
 //     res.json({imageUrl: req.file.path});
